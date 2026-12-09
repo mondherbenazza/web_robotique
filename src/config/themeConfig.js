@@ -44,8 +44,8 @@ const themeConfig = {
   // Social Media
   social: {
     facebook: 'https://www.facebook.com/profile.php?id=61588477076260',
+    instagram: 'https://www.instagram.com/club_robotique_bizerte/',
     // Add more as needed
-    // instagram: 'https://instagram.com/...',
     // twitter: 'https://twitter.com/...',
     // youtube: 'https://youtube.com/...',
   },

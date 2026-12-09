@@ -1,6 +1,6 @@
 
 import React from 'react' ;
-import { FaPhone, FaFacebook } from 'react-icons/fa';
+import { FaPhone, FaFacebook, FaInstagram } from 'react-icons/fa';
 
 /**
  * Footer/Contact Section Component
@@ -13,7 +13,7 @@ const Footer = () => {
     <footer id="contact" className="relative pt-10 md:pt-14 bg-transparent">
       <div className="container-custom">
         {/* Contact Methods */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-5 mb-12 py-6 border-y border-gray-700">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-5 mb-12 py-6 border-y border-gray-700">
           {/* Phone Contact */}
           <div className="flex items-center justify-center md:justify-start gap-3 p-4 bg-secondary/50 rounded-xl hover:bg-secondary/80 transition-colors duration-300">
             <div className="text-2xl text-primary">
@@ -31,11 +31,11 @@ const Footer = () => {
           </div>
 
           {/* Facebook Contact */}
-          <div className="flex items-center justify-center md:justify-end gap-3 p-4 bg-secondary/50 rounded-xl hover:bg-secondary/80 transition-colors duration-300">
+          <div className="flex items-center justify-center gap-3 p-4 bg-secondary/50 rounded-xl hover:bg-secondary/80 transition-colors duration-300">
             <div className="text-2xl text-blue-500">
               <FaFacebook />
             </div>
-            <div className="text-right">
+            <div>
               <a
                 href="https://www.facebook.com/profile.php?id=61588477076260"
                 target="_blank"
@@ -43,6 +43,23 @@ const Footer = () => {
                 className="text-white font-semibold text-sm md:text-base underline underline-offset-4 decoration-blue-400 hover:text-blue-200 hover:decoration-blue-300 transition-colors duration-300"
               >
                 Club Robotique Bizerte
+              </a>
+            </div>
+          </div>
+
+          {/* Instagram Contact */}
+          <div className="flex items-center justify-center md:justify-end gap-3 p-4 bg-secondary/50 rounded-xl hover:bg-secondary/80 transition-colors duration-300">
+            <div className="text-2xl text-pink-500">
+              <FaInstagram />
+            </div>
+            <div className="text-right">
+              <a
+                href="https://www.instagram.com/club_robotique_bizerte/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white font-semibold text-sm md:text-base underline underline-offset-4 decoration-pink-400 hover:text-pink-200 hover:decoration-pink-300 transition-colors duration-300"
+              >
+                @club_robotique_bizerte
               </a>
             </div>
           </div>
