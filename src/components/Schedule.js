@@ -37,11 +37,8 @@ const Schedule = () => {
               <div className="w-full flex flex-col gap-2 md:flex-1 md:min-h-[130px] lg:min-h-[110px]">
                 <div className="md:flex-1 flex items-center justify-center">
                   <div className="text-center">
-                    <p className="text-gray-300 text-lg md:text-xl lg:text-lg font-bold mt-1.5 leading-tight">
-                      1 juin - 31 Août
-                    </p>
-                    <p className="text-gray-300 text-lg md:text-xl lg:text-lg font-bold leading-tight mt-1">
-                      4h / semaine
+                    <p className="text-gray-300 text-lg md:text-xl lg:text-lg font-bold leading-tight">
+                      3h / semaine
                     </p>
                   </div>
                 </div>
