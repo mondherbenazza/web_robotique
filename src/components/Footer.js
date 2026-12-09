@@ -59,7 +59,7 @@ const Footer = () => {
                 rel="noopener noreferrer"
                 className="text-white font-semibold text-sm md:text-base underline underline-offset-4 decoration-pink-400 hover:text-pink-200 hover:decoration-pink-300 transition-colors duration-300"
               >
-                @club_robotique_bizerte
+                club_robotique_bizerte
               </a>
             </div>
           </div>
