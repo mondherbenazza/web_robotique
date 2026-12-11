@@ -1,15 +1,11 @@
-import React, { useRef } from 'react';
+import React from 'react';
 import { FaClock, FaDollarSign, FaMapMarkerAlt } from 'react-icons/fa';
-import { useInViewAnimation } from '../utils/animations';
 
 /**
  * Schedule Section Component
  * Displays meeting times and membership cost
  */
 const Schedule = () => {
-  const ref = useRef(null);
-  const isVisible = useInViewAnimation(ref);
-
   return (
     <section id="schedule" className="py-8 md:py-12 bg-transparent">
       <div className="container-custom">
@@ -22,8 +18,7 @@ const Schedule = () => {
 
         {/* Info Cards */}
         <div
-          ref={ref}
-          className={`grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-3 max-w-4xl mx-auto ${isVisible ? 'animate-fade-in' : 'opacity-0'}`}
+          className="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-3 max-w-4xl mx-auto"
         >
           {/* Schedule Card */}
           <div className="bg-gradient-to-br from-cyan-600 to-sky-400 p-0.5 rounded-2xl transform transition-all duration-500 hover:scale-[1.03] order-1">
@@ -95,7 +90,7 @@ const Schedule = () => {
               <div className="w-full flex flex-col gap-2 md:flex-1 md:min-h-[130px] lg:min-h-[110px]">
                 <div className="md:flex-1 flex items-center justify-center">
                   <p className="text-gray-300 text-lg md:text-xl lg:text-lg font-bold">
-                    50 DT / mois
+                    60 DT / mois
                   </p>
                 </div>
                 <p className="text-gray-400 text-sm md:text-base lg:text-sm leading-relaxed">

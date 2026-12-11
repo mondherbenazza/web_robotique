@@ -1,13 +1,10 @@
-import React, { useRef } from 'react';
-import { useInViewAnimation } from '../utils/animations';
+import React from 'react';
 
 /**
  * Projects Section Component
  * Showcase of robotics projects with cards
  */
 const Projects = () => {
-  const ref = useRef(null);
-  const isVisible = useInViewAnimation(ref);
   const imageBase = `${process.env.PUBLIC_URL}/images`;
 
   const projects = [
@@ -44,28 +41,25 @@ const Projects = () => {
 
         {/* Projects Grid */}
         <div
-          ref={ref}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-5 lg:gap-4"
         >
-          {projects.map((project, index) => (
+          {projects.map((project) => (
             <div
               key={project.id}
               className={`
                 group relative rounded-xl overflow-hidden
-                min-h-[220px] lg:min-h-[180px] transform transition-all duration-[250ms] hover:scale-105
-                ${isVisible ? `animate-slide-up` : 'opacity-0'}
+                min-h-[220px] lg:min-h-[180px] transform transition-all duration-[125ms] hover:scale-105
               `}
-              style={{ animationDelay: isVisible ? `${index * 30}ms` : '0ms' }}
             >
               {/* Project image */}
               <img
                 src={project.image}
                 alt={project.title}
                 className="absolute inset-0 w-full h-full object-cover"
-                loading="lazy"
+                loading="eager"
                 decoding="async"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/55 to-black/20 group-hover:from-black/80 transition-all duration-300"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/55 to-black/20 group-hover:from-black/80 transition-all duration-150"></div>
 
               {/* Content */}
               <div className="relative z-10 p-4 md:p-4 lg:p-3 h-full flex items-end justify-center text-center">

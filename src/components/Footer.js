@@ -15,11 +15,11 @@ const Footer = () => {
         {/* Contact Methods */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-5 mb-12 py-6 border-y border-gray-700">
           {/* Phone Contact */}
-          <div className="flex items-center justify-center md:justify-start gap-3 p-4 bg-secondary/50 rounded-xl hover:bg-secondary/80 transition-colors duration-300">
+          <div className="flex items-center justify-center gap-3 p-4 bg-secondary/50 rounded-xl hover:bg-secondary/80 transition-colors duration-300">
             <div className="text-2xl text-primary">
               <FaPhone />
             </div>
-            <div>
+            <div className="text-center">
               <p className="text-gray-300 text-sm md:text-sm font-bold">Téléphone</p>
               <a
                 href="tel:+21650929793"
@@ -48,11 +48,11 @@ const Footer = () => {
           </div>
 
           {/* Instagram Contact */}
-          <div className="flex items-center justify-center md:justify-end gap-3 p-4 bg-secondary/50 rounded-xl hover:bg-secondary/80 transition-colors duration-300">
+          <div className="flex items-center justify-center gap-3 p-4 bg-secondary/50 rounded-xl hover:bg-secondary/80 transition-colors duration-300">
             <div className="text-2xl text-pink-500">
               <FaInstagram />
             </div>
-            <div className="text-right">
+            <div className="text-center">
               <a
                 href="https://www.instagram.com/club_robotique_bizerte/"
                 target="_blank"

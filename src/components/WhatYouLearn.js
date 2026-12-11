@@ -1,14 +1,11 @@
-import React, { useRef } from 'react';
+import React from 'react';
 import { FaRaspberryPi, FaVials, FaRobot, FaCode } from 'react-icons/fa';
-import { useInViewAnimation } from '../utils/animations';
 
 /**
  * What You'll Learn Section Component
  * Grid displaying skills and technologies
  */
 const WhatYouLearn = () => {
-  const ref = useRef(null);
-  const isVisible = useInViewAnimation(ref);
   const imageBase = `${process.env.PUBLIC_URL}/images`;
 
   const skills = [
@@ -57,27 +54,24 @@ const WhatYouLearn = () => {
 
         {/* Skills Grid */}
         <div
-          ref={ref}
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-5 lg:gap-4"
         >
-          {skills.map((skill, index) => {
+          {skills.map((skill) => {
             const IconComponent = skill.icon;
             return (
               <div
                 key={skill.id}
                 className={`
                   relative rounded-xl overflow-hidden
-                  transform transition-all duration-[250ms] hover:scale-105
-                  ${isVisible ? `animate-slide-up` : 'opacity-0'}
+                  transform transition-all duration-[125ms] hover:scale-105
                 `}
-                style={{ animationDelay: isVisible ? `${index * 30}ms` : '0ms' }}
               >
                 {/* Image Background */}
                 <img
                   src={skill.image}
                   alt={skill.title}
                   className="absolute inset-0 w-full h-full object-cover"
-                  loading="lazy"
+                  loading="eager"
                   decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/52 to-black/30"></div>

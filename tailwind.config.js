@@ -12,7 +12,7 @@ module.exports = {
       },
       animation: {
         'fade-in': 'fadeIn 0.15s ease-in-out',
-        'slide-up': 'slideUp 0.15s ease-out',
+        'slide-up': 'slideUp 0.075s ease-out',
         'glow-pulse': 'glowPulse 2s ease-in-out infinite',
       },
       keyframes: {

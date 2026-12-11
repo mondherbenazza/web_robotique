@@ -20,7 +20,7 @@ function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-transparent text-white overflow-x-hidden">
+    <div className="min-h-screen bg-transparent text-white">
       {/* Header Navigation */}
       <Header />
 
